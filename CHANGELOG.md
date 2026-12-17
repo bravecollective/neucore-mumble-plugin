@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.1.0, 2026-12-17
+
+- Updated `tkhamez/neucore-plugin` to 6.4.0
+
 ## 5.0.0, 2026-01-08
 
 - BC break: The authenticator does no longer work with Mumble 1.3 (Mumur.ice).
